@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DropATrack</string>
+    <string name="title_home">Home</string>
+    <string name="title_room">Room</string>
+
+    <string name="hint_room_slug">Room slug</string>
+    <string name="hint_room_name_optional">Room name (optional)</string>
+    <string name="action_create_room">Create room</string>
+    <string name="action_join_room">Join room</string>
+    <string name="label_public_rooms">Public rooms</string>
+    <string name="label_now_playing">Now playing</string>
+    <string name="label_queue">Queue</string>
+    <string name="tab_youtube">YouTube</string>
+    <string name="tab_users">Users</string>
+    <string name="label_mode">Mode</string>
+    <string name="mode_remote">Remote</string>
+    <string name="mode_speaker">Speaker</string>
+</resources>
